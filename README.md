@@ -1,6 +1,7 @@
 # PRM-in-XML examples
 
 [![Example documents](https://img.shields.io/badge/Generated-Examples-yellow)](https://gerph.github.io/riscos-prminxml-examples/)
+[![DITD: HHHH](https://img.shields.io/static/v1?label=DITD&message=HHHH&color=lightgrey)](https://ditd-codes.org/HHHH)
 
 ## Introduction
 
@@ -11,6 +12,8 @@ converts the content to HTML files which can be read more easily.
 The [Releases](https://github.com/gerph/riscos-prminxml-examples/releases)
 on GitHub include archives of the generated documentation, in addition to the pages
 on the [generated website](https://gerph.github.io/riscos-prminxml-examples/).
+
+DITD code: HHHH (design: human, implementation: human, testing: human, documentation: human)
 
 ## Building the examples
 
